@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"createredirect": "ری ڈائریکٹ بݨاؤ",
+	"createredirect-desc": "آسانی نال ری ڈائریکٹ بݨاوݨ کیتے خاص صفحہ [[Special:CreateRedirect|CreateRedirect]] شامل کریندی ہے",
+	"createredirect-error": "غلطی: تصدیق ناکام تھئی۔",
+	"createredirect-enable-multiline": "ودھ عنوان پاؤ",
+	"createredirect-instructions": "ہیٹھ ݙتا فارم ورت کے، تساں ری ڈائریکٹ صفحہ بݨا سڳدے وے یا موجود صفحے کوں ری ڈائریکٹ نال بدل سڳدے وے۔",
+	"createredirect-invalid-title": "غلطی: \"$1\" درست عنوان کائنی۔",
+	"createredirect-overwrite": "انتباہ نظر انداز کرو",
+	"createredirect-page-title": "صفحہ عنوان:",
+	"createredirect-redirect-done": "\"$1\" توں \"$2\" تے ری ڈائریکٹ بݨیا",
+	"createredirect-redirect-to": "ری ڈائریکٹ کرو:",
+	"createredirect-save": "صفحہ سانبھو",
+	"createredirect-would-overwrite": "انتباہ: صفحہ \"[[:$1]]\" پہلے موجود ہے۔"
+}
